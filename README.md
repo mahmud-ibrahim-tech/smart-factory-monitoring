@@ -23,15 +23,21 @@ Temperaturüberwachung mit Python und Streamlit.
 
 ## Installation
 
+```bash
 pip install -r requirements.txt
+```
 
 ## Start
 
+```bash
 streamlit run app.py
+```
 
 ## Tests
 
+```bash
 python -m unittest -v
+```
 
 ## Hinweis
 
@@ -42,3 +48,11 @@ Alle Sensordaten und Grenzwerte sind simuliert.
 ## Autor
 
 Mahmud Ibrahim
+
+## Portfolio
+
+[Weitere Lernprojekte / More learning projects](https://github.com/mahmud-ibrahim-tech)
+
+## Online-Demo
+
+[Streamlit-Anwendung öffnen](https://mahmud-smart-factory.streamlit.app) (Verfügbarkeit nicht erneut geprüft.)
