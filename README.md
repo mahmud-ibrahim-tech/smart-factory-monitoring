@@ -49,6 +49,12 @@ Alle Sensordaten und Grenzwerte sind simuliert.
 
 Mahmud Ibrahim
 
+## MI LAB — Engineering Portfolio
+
+[Interactive MI LAB portfolio](https://mahmud-ibrahim-tech.github.io/mahmud-ibrahim-tech/) · [LinkedIn](https://www.linkedin.com/in/mahmud-ibrahim-tech/)
+
+Explore all five independent learning simulations and interactive challenges in one place.
+
 ## Portfolio
 
 [Weitere Lernprojekte / More learning projects](https://github.com/mahmud-ibrahim-tech)

@@ -8,6 +8,16 @@ st.set_page_config(
     layout="wide"
 )
 
+# Shared MI LAB identity; the simulation stays independent.
+from pathlib import Path
+st.sidebar.image(str(Path(__file__).with_name("mi-lab-logo.webp")), width=100)
+st.sidebar.caption("MI LAB · Mahmud Ibrahim · Station 03")
+st.sidebar.markdown("[← MI LAB · Portfolio](https://mahmud-ibrahim-tech.github.io/mahmud-ibrahim-tech/)")
+with st.sidebar.expander("Weitere Stationen / Other stations"):
+    st.markdown("[Robotics](https://mahmud-robotic-arm.streamlit.app/)\n\n[Automation](https://mahmud-industrial-automation.streamlit.app/)\n\n**Monitoring · aktuell / current**\n\n[Traffic](https://mahmud-smart-traffic.streamlit.app/)\n\n[Cybersecurity](https://mahmud-industrial-security.streamlit.app/)")
+st.sidebar.divider()
+
+
 st.title("⚙️ Smart Factory Monitoring")
 st.caption("Industrielle Maschinenüberwachung – Simulation")
 
