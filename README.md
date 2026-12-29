@@ -1,4 +1,4 @@
-<p align="center"><img src="https://raw.githubusercontent.com/mahmud-ibrahim-tech/mahmud-ibrahim-tech/main/docs/logo.webp" alt="MI LAB" width="72"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/mahmud-ibrahim-tech/mahmud-ibrahim-tech/main/docs/logo.webp" alt="Mahmud Ibrahim" width="72"></p>
 
 # Smart Factory Monitoring
 
@@ -6,7 +6,7 @@
 
 Eine Lernsimulation für die Überwachung von vier industriellen Motoren, Temperaturverläufen und Warnzuständen.
 
-[**Interaktive Demo öffnen**](https://mahmud-smart-factory.streamlit.app/) · [Tests & GitHub Actions](https://github.com/mahmud-ibrahim-tech/smart-factory-monitoring/actions) · [MI LAB Portfolio](https://mahmud-ibrahim-tech.github.io/mahmud-ibrahim-tech/)
+[**Interaktive Demo öffnen**](https://mahmud-smart-factory.streamlit.app/) · [Tests & GitHub Actions](https://github.com/mahmud-ibrahim-tech/smart-factory-monitoring/actions) · [Technikportfolio](https://mahmud-ibrahim-tech.github.io/mahmud-ibrahim-tech/)
 
 ## Einblick in die Live-Demo
 
@@ -88,9 +88,9 @@ Alle Sensordaten und Grenzwerte sind simuliert.
 
 Mahmud Ibrahim
 
-## MI LAB — Engineering Portfolio
+## Mahmud Ibrahim — Engineering Portfolio
 
-[Interactive MI LAB portfolio](https://mahmud-ibrahim-tech.github.io/mahmud-ibrahim-tech/) · [LinkedIn](https://www.linkedin.com/in/mahmud-ibrahim-tech/)
+[Interactive Mahmud Ibrahim portfolio](https://mahmud-ibrahim-tech.github.io/mahmud-ibrahim-tech/) · [LinkedIn](https://www.linkedin.com/in/mahmud-ibrahim-tech/)
 
 Explore all five independent learning simulations and interactive challenges in one place.
 
@@ -101,3 +101,8 @@ Explore all five independent learning simulations and interactive challenges in 
 ## Online-Demo
 
 [Streamlit-Anwendung öffnen](https://mahmud-smart-factory.streamlit.app) (Kostenloser Dienst; die Anwendung kann bei Inaktivität pausieren.)
+
+
+## Herkunft, Rechte und Datenschutz
+
+[Quellen- und Rechtehinweise](SOURCE_PROVENANCE.md) · [Drittanbieter-Lizenzen](THIRD_PARTY_NOTICES.md) · [Nutzungs- und Datenschutzhinweise](https://mahmud-ibrahim-tech.github.io/mahmud-ibrahim-tech/privacy.html). Lernprojekt mit KI-Unterstützung; keine industrielle Zertifizierung oder geschäftliche Zugehörigkeit.
