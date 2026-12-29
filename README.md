@@ -1,4 +1,35 @@
+<p align="center"><img src="https://raw.githubusercontent.com/mahmud-ibrahim-tech/mahmud-ibrahim-tech/main/docs/logo.webp" alt="MI LAB" width="72"></p>
+
 # Smart Factory Monitoring
+
+**Wie erkenne ich anhand von Messdaten, wann eine Maschine auffällig wird?**
+
+Eine Lernsimulation für die Überwachung von vier industriellen Motoren, Temperaturverläufen und Warnzuständen.
+
+[**Interaktive Demo öffnen**](https://mahmud-smart-factory.streamlit.app/) · [Tests & GitHub Actions](https://github.com/mahmud-ibrahim-tech/smart-factory-monitoring/actions) · [MI LAB Portfolio](https://mahmud-ibrahim-tech.github.io/mahmud-ibrahim-tech/)
+
+## So funktioniert das Modell
+
+```mermaid
+flowchart LR
+  A["Vier simulierte Motoren"] --> B["Temperaturdaten"]
+  B --> C["Zustandsbewertung"]
+  C --> D["Normal / Warnung / Kritisch"]
+  B --> E["Verlaufsdiagramm"]
+  E --> F["CSV-Export"]
+```
+
+*Vereinfachtes Funktionsmodell, keine industrielle Schaltungs- oder Sicherheitsdokumentation.*
+
+## Selbst ausprobieren
+
+Die Temperaturverläufe und Warnzustände der vier Motoren vergleichen. Messdaten exportieren und einen auffälligen Verlauf anhand der Zeitreihe erklären.
+
+**Fragen zum Weiterlernen:** Was ist der Unterschied zwischen einem Messwert, einem Grenzwert und einem tatsächlichen Maschinenfehler?
+
+---
+
+## Technische Dokumentation
 
 Ein Lernprojekt zur Simulation industrieller
 Temperaturüberwachung mit Python und Streamlit.
